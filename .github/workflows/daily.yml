@@ -26,7 +26,9 @@ jobs:
           grep '^DATE=' log.txt >> "$GITHUB_ENV"
       - name: Release (public link for Zapier)
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh release create "reel-$DATE" output/reel.mp4 output/reel.txt --title "Reel $DATE" --notes-file output/reel.txt
+        run: |
+          gh release delete "reel-$DATE" --cleanup-tag -y || true
+          gh release create "reel-$DATE" output/reel.mp4 output/reel.txt --title "Reel $DATE" --notes-file output/reel.txt
       - name: Zapier ko bhejo (YouTube upload)
         env:
           HOOK: ${{ secrets.ZAPIER_HOOK }}
