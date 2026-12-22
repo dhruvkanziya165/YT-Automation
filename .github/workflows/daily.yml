@@ -1,0 +1,41 @@
+name: daily-reel
+on:
+  schedule:
+    - cron: '10 23 * * *'   # ~4:40 AM IST, upload ~5 AM tak
+  workflow_dispatch:
+    inputs:
+      date: { description: 'YYYY-MM-DD (khali = aaj)', required: false }
+permissions:
+  contents: write
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - run: npm install && npx playwright install --with-deps chromium
+      - name: Render
+        env: { DAY: "${{ github.event.inputs.date }}" }
+        run: |
+          python daily.py "$DAY" | tee log.txt
+          grep '^DATE=' log.txt >> "$GITHUB_ENV"
+      - name: Release (public link for Zapier)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create "reel-$DATE" output/reel.mp4 output/reel.txt --title "Reel $DATE" --notes-file output/reel.txt
+      - name: Zapier ko bhejo (YouTube upload)
+        env:
+          HOOK: ${{ secrets.ZAPIER_HOOK }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "ZAPIER_HOOK secret set nahi hai"; exit 1; fi
+          TITLE=$(head -n1 output/reel.txt)
+          DESC=$(tail -n +3 output/reel.txt)
+          URL="https://github.com/$REPO/releases/download/reel-$DATE/reel.mp4"
+          jq -n --arg t "$TITLE" --arg d "$DESC" --arg u "$URL" --arg g "KyaHoAgar,ScienceFacts,HindiFacts,Shorts,SochoZara" \
+            '{title:$t, description:$d, video_url:$u, tags:$g}' > payload.json
+          curl -fsS -X POST -H 'Content-Type: application/json' -d @payload.json "$HOOK"

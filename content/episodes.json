@@ -1,0 +1,574 @@
+[
+ {
+  "slug": "sooraj_gayab",
+  "title": "Kya ho agar Sooraj achanak gayab ho jaye?",
+  "caption": "Kya ho agar Sooraj achanak gayab ho jaye? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #space",
+  "lines": [
+   {
+    "say": "सोचो, सूरज अभी गायब हो जाए!",
+    "show": "Socho, Sooraj abhi gayab ho jaye!",
+    "head": "SOORAJ GAYAB?",
+    "bg": "sky",
+    "prop": "nosun",
+    "mood": "scared"
+   },
+   {
+    "say": "आपको आठ मिनट तक पता भी नहीं चलेगा।",
+    "show": "Aapko 8 minute tak pata bhi nahi chalega.",
+    "head": "8 MINUTE",
+    "bg": "sky",
+    "prop": "sun",
+    "mood": "think"
+   },
+   {
+    "say": "क्योंकि उसकी रोशनी धरती तक इतनी देर में आती है।",
+    "show": "Kyunki uski roshni itni der mein aati hai.",
+    "head": "LIGHT DELAY",
+    "bg": "space",
+    "prop": "sun",
+    "mood": "think"
+   },
+   {
+    "say": "फिर अंधेरा, और धरती सीधी अंतरिक्ष में निकल जाएगी।",
+    "show": "Phir andhera, aur dharti seedhi space mein nikal jayegi.",
+    "head": "ORBIT KHATAM",
+    "bg": "space",
+    "prop": "earth",
+    "mood": "scared"
+   },
+   {
+    "say": "कुछ ही हफ़्तों में ज़्यादातर जगह बर्फ़ जम जाएगी।",
+    "show": "Kuch hi hafton mein zyadatar jagah barf jam jayegi.",
+    "head": "SAB JAM GAYA",
+    "bg": "ice",
+    "prop": "nosun",
+    "mood": "scared"
+   },
+   {
+    "say": "आप कितने दिन बचोगे? कमेंट करो!",
+    "show": "Aap kitne din bachoge? Comment karo!",
+    "head": "AAP BATAO",
+    "bg": "night",
+    "prop": "earth",
+    "mood": "think"
+   }
+  ]
+ },
+ {
+  "slug": "chaand_gayab",
+  "title": "Kya ho agar Chaand gayab ho jaye?",
+  "caption": "Kya ho agar Chaand gayab ho jaye? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #moon",
+  "lines": [
+   {
+    "say": "अगर आज रात चाँद गायब हो जाए, तो?",
+    "show": "Agar aaj raat Chaand gayab ho jaye, toh?",
+    "head": "CHAAND GAYAB?",
+    "bg": "night",
+    "prop": "moon",
+    "mood": "scared"
+   },
+   {
+    "say": "रातें पहले से बहुत ज़्यादा काली हो जाएँगी।",
+    "show": "Raatein pehle se bahut zyada kaali ho jayengi.",
+    "head": "GHUP ANDHERA",
+    "bg": "night",
+    "prop": "none",
+    "mood": "scared"
+   },
+   {
+    "say": "समुद्र के ज्वार भाटा बहुत कमज़ोर पड़ जाएँगे।",
+    "show": "Samundar ke jwar bhata bahut kamzor pad jayenge.",
+    "head": "TIDES DOWN",
+    "bg": "sea",
+    "prop": "moon",
+    "mood": "think"
+   },
+   {
+    "say": "और लाखों साल में धरती का झुकाव डगमगा सकता है।",
+    "show": "Aur laakhon saal mein dharti ka jhukaav dagmaga sakta hai.",
+    "head": "MAUSAM GADBAD",
+    "bg": "space",
+    "prop": "earth",
+    "mood": "scared"
+   },
+   {
+    "say": "चाँद के लिए एक लाइक तो बनता है!",
+    "show": "Chaand ke liye ek like toh banta hai!",
+    "head": "LIKE KARO",
+    "bg": "night",
+    "prop": "moon",
+    "mood": "idle"
+   }
+  ]
+ },
+ {
+  "slug": "space_bina_suit",
+  "title": "Space mein bina suit ke kya hoga?",
+  "caption": "Space mein bina suit ke kya hoga? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #space",
+  "lines": [
+   {
+    "say": "स्पेस में बिना सूट के निकल गए, तो क्या होगा?",
+    "show": "Space mein bina suit ke nikle, toh kya hoga?",
+    "head": "BINA SUIT?",
+    "bg": "space",
+    "prop": "earth",
+    "mood": "scared"
+   },
+   {
+    "say": "फ़िल्मों जैसा, शरीर फटेगा नहीं।",
+    "show": "Filmon jaisa, sharir phatega nahi.",
+    "head": "BLAST? NAHI",
+    "bg": "space",
+    "prop": "none",
+    "mood": "think"
+   },
+   {
+    "say": "लेकिन लगभग पंद्रह सेकंड में आप बेहोश हो जाओगे।",
+    "show": "Lekin lagbhag 15 second mein aap behosh ho jaoge.",
+    "head": "15 SECOND",
+    "bg": "space",
+    "prop": "none",
+    "mood": "scared"
+   },
+   {
+    "say": "क्योंकि वहाँ ना ऑक्सीजन है, ना हवा का दबाव।",
+    "show": "Kyunki wahan na oxygen hai, na hawa ka dabaav.",
+    "head": "NO OXYGEN",
+    "bg": "space",
+    "prop": "moon",
+    "mood": "scared"
+   },
+   {
+    "say": "आप स्पेस जाओगे? हाँ या ना लिखो!",
+    "show": "Aap space jaoge? Haan ya na likho!",
+    "head": "HAAN YA NA?",
+    "bg": "night",
+    "prop": "earth",
+    "mood": "think"
+   }
+  ]
+ },
+ {
+  "slug": "venus_din",
+  "title": "Kahan ek din, ek saal se bhi lamba hai?",
+  "caption": "Kahan ek din, ek saal se bhi lamba hai? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #venus",
+  "lines": [
+   {
+    "say": "एक ग्रह पर एक दिन, एक साल से भी लंबा है!",
+    "show": "Ek grah par ek din, ek saal se bhi lamba hai!",
+    "head": "DIN > SAAL?",
+    "bg": "space",
+    "prop": "venus",
+    "mood": "scared"
+   },
+   {
+    "say": "उसका नाम है शुक्र, यानी वीनस।",
+    "show": "Uska naam hai Shukra, yaani Venus.",
+    "head": "VENUS",
+    "bg": "space",
+    "prop": "venus",
+    "mood": "idle"
+   },
+   {
+    "say": "उसे एक बार घूमने में दो सौ तैंतालीस दिन लगते हैं।",
+    "show": "Use ek baar ghoomne mein 243 din lagte hain.",
+    "head": "243 DIN",
+    "bg": "space",
+    "prop": "venus",
+    "mood": "think"
+   },
+   {
+    "say": "पर सूरज का चक्कर, दो सौ पच्चीस दिन में पूरा।",
+    "show": "Par Sooraj ka chakkar 225 din mein poora.",
+    "head": "225 DIN",
+    "bg": "space",
+    "prop": "sun",
+    "mood": "think"
+   },
+   {
+    "say": "दिमाग घूम गया? दोस्त को भेजो!",
+    "show": "Dimaag ghoom gaya? Dost ko bhejo!",
+    "head": "SHARE KARO",
+    "bg": "night",
+    "prop": "venus",
+    "mood": "scared"
+   }
+  ]
+ },
+ {
+  "slug": "neutron_star",
+  "title": "Ek chammach ka wazan arabon ton?",
+  "caption": "Ek chammach ka wazan arabon ton? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #stars",
+  "lines": [
+   {
+    "say": "एक चम्मच चीज़, और वज़न अरबों टन!",
+    "show": "Ek chammach cheez, aur wazan arabon ton!",
+    "head": "ARABON TON?",
+    "bg": "space",
+    "prop": "star",
+    "mood": "scared"
+   },
+   {
+    "say": "ये है न्यूट्रॉन स्टार का पदार्थ।",
+    "show": "Ye hai neutron star ka padarth.",
+    "head": "NEUTRON STAR",
+    "bg": "space",
+    "prop": "star",
+    "mood": "idle"
+   },
+   {
+    "say": "जब बड़ा तारा फटता है, तो उसका बीच वाला हिस्सा सिकुड़ जाता है।",
+    "show": "Bada taara phatta hai, toh beech ka hissa sikud jata hai.",
+    "head": "SUPERNOVA",
+    "bg": "space",
+    "prop": "star",
+    "mood": "think"
+   },
+   {
+    "say": "सूरज से भारी, पर साइज़ में बस एक शहर जितना।",
+    "show": "Sooraj se bhaari, par size bas ek sheher jitna.",
+    "head": "CITY SIZE",
+    "bg": "space",
+    "prop": "star",
+    "mood": "scared"
+   },
+   {
+    "say": "ऐसे और राज़ के लिए फ़ॉलो करो!",
+    "show": "Aise aur raaz ke liye follow karo!",
+    "head": "FOLLOW KARO",
+    "bg": "night",
+    "prop": "star",
+    "mood": "idle"
+   }
+  ]
+ },
+ {
+  "slug": "everest_samundar",
+  "title": "Kya Everest samundar mein doob sakta hai?",
+  "caption": "Kya Everest samundar mein doob sakta hai? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #ocean",
+  "lines": [
+   {
+    "say": "पूरा एवरेस्ट समुद्र में डाल दो, तो क्या होगा?",
+    "show": "Poora Everest samundar mein daal do, toh?",
+    "head": "EVEREST DOOBEGA?",
+    "bg": "sky",
+    "prop": "mountain",
+    "mood": "think"
+   },
+   {
+    "say": "सबसे गहरी जगह है मारियाना ट्रेंच।",
+    "show": "Sabse gehri jagah hai Mariana Trench.",
+    "head": "MARIANA",
+    "bg": "sea",
+    "prop": "none",
+    "mood": "idle"
+   },
+   {
+    "say": "गहराई लगभग ग्यारह किलोमीटर।",
+    "show": "Gehraai lagbhag 11 kilometre.",
+    "head": "11 KM",
+    "bg": "sea",
+    "prop": "none",
+    "mood": "scared"
+   },
+   {
+    "say": "एवरेस्ट पूरा डूबेगा, ऊपर दो किलोमीटर पानी बचेगा।",
+    "show": "Everest poora doobega, upar 2 km paani bachega.",
+    "head": "2 KM UPAR",
+    "bg": "sea",
+    "prop": "mountain",
+    "mood": "scared"
+   },
+   {
+    "say": "आपको गहरे पानी से डर लगता है?",
+    "show": "Aapko gehre paani se darr lagta hai?",
+    "head": "DARR LAGTA?",
+    "bg": "sea",
+    "prop": "mountain",
+    "mood": "think"
+   }
+  ]
+ },
+ {
+  "slug": "saturn_paani",
+  "title": "Kaun sa grah paani par tair sakta hai?",
+  "caption": "Kaun sa grah paani par tair sakta hai? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #saturn",
+  "lines": [
+   {
+    "say": "एक ग्रह है, जो पानी पर तैर सकता है!",
+    "show": "Ek grah hai, jo paani par tair sakta hai!",
+    "head": "TAIRNE WALA GRAH",
+    "bg": "sea",
+    "prop": "saturn",
+    "mood": "scared"
+   },
+   {
+    "say": "वो है शनि, यानी सैटर्न।",
+    "show": "Wo hai Shani, yaani Saturn.",
+    "head": "SATURN",
+    "bg": "space",
+    "prop": "saturn",
+    "mood": "idle"
+   },
+   {
+    "say": "वो बहुत बड़ा है, पर उसका घनत्व पानी से भी कम है।",
+    "show": "Bahut bada hai, par density paani se bhi kam.",
+    "head": "HALKA GIANT",
+    "bg": "space",
+    "prop": "saturn",
+    "mood": "think"
+   },
+   {
+    "say": "बस इतना बड़ा बाथटब कहीं मिलेगा नहीं।",
+    "show": "Bas itna bada bathtub kahin milega nahi.",
+    "head": "BATHTUB?",
+    "bg": "sea",
+    "prop": "saturn",
+    "mood": "think"
+   },
+   {
+    "say": "आपका पसंदीदा ग्रह कौन सा है?",
+    "show": "Aapka favourite grah kaun sa hai?",
+    "head": "COMMENT KARO",
+    "bg": "night",
+    "prop": "saturn",
+    "mood": "idle"
+   }
+  ]
+ },
+ {
+  "slug": "jupiter_size",
+  "title": "Jupiter ke andar kitni dharti aa sakti hain?",
+  "caption": "Jupiter ke andar kitni dharti aa sakti hain? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #jupiter",
+  "lines": [
+   {
+    "say": "एक ग्रह के अंदर, तेरह सौ धरती समा सकती हैं!",
+    "show": "Ek grah mein 1300 dharti sama sakti hain!",
+    "head": "1300 DHARTI",
+    "bg": "space",
+    "prop": "jupiter",
+    "mood": "scared"
+   },
+   {
+    "say": "वो है बृहस्पति, यानी जुपिटर।",
+    "show": "Wo hai Brihaspati, yaani Jupiter.",
+    "head": "JUPITER",
+    "bg": "space",
+    "prop": "jupiter",
+    "mood": "idle"
+   },
+   {
+    "say": "उसका लाल धब्बा असल में एक विशाल तूफ़ान है।",
+    "show": "Uska laal dhabba asal mein ek vishaal toofan hai.",
+    "head": "MAHA TOOFAN",
+    "bg": "space",
+    "prop": "jupiter",
+    "mood": "scared"
+   },
+   {
+    "say": "जो धरती से भी बड़ा है।",
+    "show": "Jo dharti se bhi bada hai.",
+    "head": "DHARTI SE BADA",
+    "bg": "space",
+    "prop": "earth",
+    "mood": "think"
+   },
+   {
+    "say": "ये बात किसको पता होनी चाहिए? भेजो!",
+    "show": "Ye baat kise pata honi chahiye? Bhejo!",
+    "head": "SHARE KARO",
+    "bg": "night",
+    "prop": "jupiter",
+    "mood": "idle"
+   }
+  ]
+ },
+ {
+  "slug": "chaand_nishaan",
+  "title": "Chaand par pairon ke nishaan kab tak rahenge?",
+  "caption": "Chaand par pairon ke nishaan kab tak rahenge? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #moon",
+  "lines": [
+   {
+    "say": "चाँद पर पड़े पैरों के निशान कब मिटेंगे?",
+    "show": "Chaand par pairon ke nishaan kab mitenge?",
+    "head": "KAB MITENGE?",
+    "bg": "space",
+    "prop": "foot",
+    "mood": "think"
+   },
+   {
+    "say": "शायद लाखों साल तक नहीं!",
+    "show": "Shayad laakhon saal tak nahi!",
+    "head": "LAAKHON SAAL",
+    "bg": "space",
+    "prop": "foot",
+    "mood": "scared"
+   },
+   {
+    "say": "क्योंकि वहाँ ना हवा चलती है, ना बारिश होती है।",
+    "show": "Kyunki wahan na hawa chalti hai, na baarish.",
+    "head": "NA HAWA",
+    "bg": "space",
+    "prop": "moon",
+    "mood": "think"
+   },
+   {
+    "say": "बस छोटे उल्कापिंड उन्हें धीरे धीरे घिसते हैं।",
+    "show": "Bas chhote ulkapind unhe dheere dheere ghiste hain.",
+    "head": "DHEERE DHEERE",
+    "bg": "space",
+    "prop": "moon",
+    "mood": "idle"
+   },
+   {
+    "say": "आप चाँद पर क्या लिखकर आओगे?",
+    "show": "Aap Chaand par kya likh kar aaoge?",
+    "head": "AAP BATAO",
+    "bg": "night",
+    "prop": "moon",
+    "mood": "think"
+   }
+  ]
+ },
+ {
+  "slug": "space_khamosh",
+  "title": "Space mein cheekho to kya hoga?",
+  "caption": "Space mein cheekho to kya hoga? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #space",
+  "lines": [
+   {
+    "say": "स्पेस में ज़ोर से चीखो, तो कौन सुनेगा?",
+    "show": "Space mein zor se cheekho, toh kaun sunega?",
+    "head": "CHEEKHO!",
+    "bg": "space",
+    "prop": "sound",
+    "mood": "scared"
+   },
+   {
+    "say": "कोई भी नहीं!",
+    "show": "Koi bhi nahi!",
+    "head": "KOI NAHI",
+    "bg": "space",
+    "prop": "sound",
+    "mood": "scared"
+   },
+   {
+    "say": "आवाज़ को चलने के लिए हवा जैसी कोई चीज़ चाहिए।",
+    "show": "Awaaz ko chalne ke liye hawa jaisi cheez chahiye.",
+    "head": "HAWA ZAROORI",
+    "bg": "sky",
+    "prop": "sound",
+    "mood": "think"
+   },
+   {
+    "say": "इसलिए अंतरिक्ष यात्री रेडियो से बात करते हैं।",
+    "show": "Isliye astronaut radio se baat karte hain.",
+    "head": "RADIO",
+    "bg": "space",
+    "prop": "earth",
+    "mood": "idle"
+   },
+   {
+    "say": "शांति पसंद है? तो लाइक करो।",
+    "show": "Shaanti pasand hai? Toh like karo.",
+    "head": "LIKE KARO",
+    "bg": "night",
+    "prop": "moon",
+    "mood": "idle"
+   }
+  ]
+ },
+ {
+  "slug": "bijli_garam",
+  "title": "Bijli Sooraj se bhi garam?",
+  "caption": "Bijli Sooraj se bhi garam? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #lightning",
+  "lines": [
+   {
+    "say": "आसमान की बिजली, सूरज से भी गरम!",
+    "show": "Aasmaan ki bijli, Sooraj se bhi garam!",
+    "head": "SOORAJ SE GARAM",
+    "bg": "night",
+    "prop": "bolt",
+    "mood": "scared"
+   },
+   {
+    "say": "सूरज की सतह लगभग साढ़े पाँच हज़ार डिग्री पर है।",
+    "show": "Sooraj ki satah lagbhag 5500 degree par hai.",
+    "head": "5500°C",
+    "bg": "space",
+    "prop": "sun",
+    "mood": "think"
+   },
+   {
+    "say": "बिजली के रास्ते की हवा करीब तीस हज़ार डिग्री तक पहुँचती है।",
+    "show": "Bijli ki hawa kareeb 30000 degree tak pahunchti hai.",
+    "head": "30,000°C",
+    "bg": "night",
+    "prop": "bolt",
+    "mood": "scared"
+   },
+   {
+    "say": "इसीलिए हवा फैलती है, और आपको गरज सुनाई देती है।",
+    "show": "Isiliye hawa phailti hai, aur garaj sunai deti hai.",
+    "head": "GARAJ",
+    "bg": "night",
+    "prop": "bolt",
+    "mood": "think"
+   },
+   {
+    "say": "बिजली कड़के तो घर के अंदर रहो!",
+    "show": "Bijli kadke toh ghar ke andar raho!",
+    "head": "SAFE RAHO",
+    "bg": "night",
+    "prop": "bolt",
+    "mood": "idle"
+   }
+  ]
+ },
+ {
+  "slug": "octopus_dil",
+  "title": "Kis jaanwar ke teen dil hote hain?",
+  "caption": "Kis jaanwar ke teen dil hote hain? Comment mein apna jawab likho! Roz ek naya sawaal: follow karo.\n#KyaHoAgar #ScienceFacts #HindiFacts #animals",
+  "lines": [
+   {
+    "say": "एक जानवर के तीन दिल होते हैं!",
+    "show": "Ek jaanwar ke teen dil hote hain!",
+    "head": "3 DIL?",
+    "bg": "sea",
+    "prop": "hearts",
+    "mood": "scared"
+   },
+   {
+    "say": "और उसका खून नीले रंग का होता है।",
+    "show": "Aur uska khoon neele rang ka hota hai.",
+    "head": "NEELA KHOON",
+    "bg": "sea",
+    "prop": "octopus",
+    "mood": "scared"
+   },
+   {
+    "say": "वो है ऑक्टोपस।",
+    "show": "Wo hai octopus.",
+    "head": "OCTOPUS",
+    "bg": "sea",
+    "prop": "octopus",
+    "mood": "idle"
+   },
+   {
+    "say": "दो दिल गलफड़ों के लिए, और एक पूरे शरीर के लिए।",
+    "show": "Do dil gills ke liye, aur ek poore sharir ke liye.",
+    "head": "2 + 1",
+    "bg": "sea",
+    "prop": "hearts",
+    "mood": "think"
+   },
+   {
+    "say": "आपका एक दिल किसके पास है? बताओ!",
+    "show": "Aapka ek dil kiske paas hai? Batao!",
+    "head": "BATAO",
+    "bg": "sea",
+    "prop": "hearts",
+    "mood": "think"
+   }
+  ]
+ }
+]
